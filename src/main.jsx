@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client';
 import { ArrowUpRight, Menu, X, Check, ShoppingBag, Monitor, CalendarDays, GraduationCap, BarChart3, MessageCircle, Code2, ShieldCheck, Zap, ChevronRight, Mail, Phone, MapPin } from 'lucide-react';
 import './styles.css';
 
-const WHATSAPP = 'https://wa.me/244900000000?text=' + encodeURIComponent('Olá, GaraServiços! Gostaria de pedir um orçamento.');
+const WHATSAPP = 'https://wa.me/244945933102?text=' + encodeURIComponent('Olá, GaraServiços! Gostaria de pedir um orçamento.');
 const services = [
   { icon: ShoppingBag, n: '01', title: 'Criação de lojas online', desc: 'Venda os seus produtos todos os dias com uma loja digital simples, segura e adaptada ao telemóvel.' },
   { icon: Monitor, n: '02', title: 'Criação de sites empresariais', desc: 'Apresente a sua empresa com um site profissional, moderno e preparado para conquistar clientes.' },
@@ -22,7 +22,7 @@ function App() {
   const submit = (e) => {
     e.preventDefault();
     const msg = 'Olá, GaraServiços!\nNome: ' + form.name + '\nEmpresa: ' + form.company + '\nServiço: ' + form.service + '\nProjeto: ' + form.details;
-    window.open('https://wa.me/244900000000?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
+    window.open('https://wa.me/244945933102?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
     setSent(true);
   };
   const closeMenu = () => setMenuOpen(false);
